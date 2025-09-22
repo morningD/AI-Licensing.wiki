@@ -1,9 +1,9 @@
 ## [OpenMDW License Agreement v1.0](https://github.com/OpenMDW/OpenMDW)
 
-### Readings:
+### Readings
 - [Why We Built the OpenMDW License: A Comprehensive License for ML Models](https://huggingface.co/blog/linuxfoundation/openmdw), Matt White
 
-### License Text:
+### License Text
 ```
 OpenMDW License Agreement, version 1.0 (OpenMDW-1.0)
 
@@ -59,14 +59,14 @@ USE THEREOF OR OTHER DEALINGS THEREIN.
 
 ---
 
-### Features:
+### Features
 * Cover model architecture and parameters, associated data, documentation and software
 * Grant copyright, patent, database, and trade secret rights
 * Retain copy of agreement and notices in the "distribution" (no defined)
 * Termination upon initiation of a patent lawsuit
 * Declare no restrictions on model outputs
 
-### My Comments:
+### My Comments
 
 1. Why use the term “License Agreement”? To me, “License Agreement” carries a different connotation than “License”, as it is usually associated with proprietary works, whereas OpenMDW is intended for open source use.
 2. "Model Materials" includes model architecture and parameters, associated data, documentation and software. Thus, it covers models, data, and software altogether. But what happens to their original licenses?
