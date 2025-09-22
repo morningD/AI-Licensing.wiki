@@ -1,6 +1,6 @@
 ### Readings
-- [OpenMDW License Agreement v1.0](https://github.com/OpenMDW/OpenMDW)
-- [OpenMDW A permissive license specifically crafted for machine‑learning models](https://openmdw.ai)
+- [OpenMDW License Agreement v1.0](https://github.com/OpenMDW/OpenMDW), GitHub repo
+- [OpenMDW A permissive license specifically crafted for machine‑learning models](https://openmdw.ai), Official Website
 - [Why We Built the OpenMDW License: A Comprehensive License for ML Models](https://huggingface.co/blog/linuxfoundation/openmdw), Matt White
 
 ### License Text
