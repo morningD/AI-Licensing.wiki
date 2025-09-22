@@ -59,7 +59,7 @@ USE THEREOF OR OTHER DEALINGS THEREIN.
 
 ---
 
-Features:
+### Features:
 * Cover model architecture and parameters, associated data, documentation and software
 * Grant copyright, patent, database, and trade secret rights
 * Retain copy of agreement and notices in the "distribution" (no defined)
