@@ -1,0 +1,4 @@
+[Home](https://github.com/morningD/AI-Licensing/wiki)
+
+[Model Licenses](https://github.com/morningD/AI-Licensing/wiki/Model-Licenses)
+  * [OpenMDW License Agreement v1.0](https://github.com/morningD/AI-Licensing/wiki/OpenMDW-License-Agreement-v1.0)
