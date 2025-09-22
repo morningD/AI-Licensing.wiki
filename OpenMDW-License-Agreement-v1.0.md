@@ -73,4 +73,23 @@ USE THEREOF OR OTHER DEALINGS THEREIN.
 3. It grants copyright, patent, database, and trade secret rights, but does not specify whether these rights are revocable.
 4. Does remote access constitute “distribution” of Model Materials?
 
+### Contributors
+
+Steve Winslow (Linux Foundation)
+
+**Matt White (PyTorch Foundation/Linux Foundation)**
+
+David Platz (Amazon)
+
+Jonathan Torres (Meta)
+
+John McBroom (IBM)
+
+David Rudin (Microsoft)
+
+Robert Shatto (IBM)
+
+Michael Dolan (Linux Foundation)
+
+
 
