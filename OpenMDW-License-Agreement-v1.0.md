@@ -3,6 +3,27 @@
 - [OpenMDW A permissive license specifically crafted for machine‑learning models](https://openmdw.ai), Official Website
 - [Why We Built the OpenMDW License: A Comprehensive License for ML Models](https://huggingface.co/blog/linuxfoundation/openmdw), Matt White
 
+### Contributors
+
+Steve Winslow (Linux Foundation)
+
+**Matt White (PyTorch Foundation/Linux Foundation)**
+
+David Platz (Amazon)
+
+Jonathan Torres (Meta)
+
+John McBroom (IBM)
+
+David Rudin (Microsoft)
+
+Robert Shatto (IBM)
+
+Michael Dolan (Linux Foundation)
+
+### Date
+Apr 19 2025
+
 ### License Text
 ```
 OpenMDW License Agreement, version 1.0 (OpenMDW-1.0)
@@ -72,24 +93,6 @@ USE THEREOF OR OTHER DEALINGS THEREIN.
 2. "Model Materials" includes model architecture and parameters, associated data, documentation and software. Thus, it covers models, data, and software altogether. But what happens to their original licenses?
 3. It grants copyright, patent, database, and trade secret rights, but does not specify whether these rights are revocable.
 4. Does remote access constitute “distribution” of Model Materials?
-
-### Contributors
-
-Steve Winslow (Linux Foundation)
-
-**Matt White (PyTorch Foundation/Linux Foundation)**
-
-David Platz (Amazon)
-
-Jonathan Torres (Meta)
-
-John McBroom (IBM)
-
-David Rudin (Microsoft)
-
-Robert Shatto (IBM)
-
-Michael Dolan (Linux Foundation)
 
 
 
