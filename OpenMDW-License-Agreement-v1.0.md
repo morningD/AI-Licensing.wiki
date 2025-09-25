@@ -93,6 +93,5 @@ USE THEREOF OR OTHER DEALINGS THEREIN.
 2. "Model Materials" includes model architecture and parameters, associated data, documentation and software. Thus, it covers models, data, and software altogether. But what happens to their original licenses?
 3. It grants copyright, patent, database, and trade secret rights, but does not specify whether these rights are revocable.
 4. Does remote access constitute “distribution” of Model Materials?
-
-
+5. What is the definition of a derivative, and what restrictions apply to it?
 
