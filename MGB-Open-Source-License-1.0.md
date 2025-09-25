@@ -210,7 +210,7 @@ END OF TERMS AND CONDITIONS
 
 ### Features
 1. It covers nearly everything, including ‘Model Materials’ (model architecture, code, documentation, and weights, ...), as well as code, databases, graphs, ...
-2. Includes obligations to comply with HIPAA.
+2. Includes obligations to comply with HIPAA. (maybe a violation of OSD6)
 3. Define "Derivative Works" and "Contribution".
 4. Termination again patent action.
 5. Insert an attribution statement requirement for redistribution.
