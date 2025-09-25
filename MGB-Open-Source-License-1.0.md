@@ -207,3 +207,21 @@ END OF TERMS AND CONDITIONS
 ```
 ---
 
+
+### Features
+1. It covers nearly everything, including ‘Model Materials’ (model architecture, code, documentation, and weights, ...), as well as code, databases, graphs, ...
+2. Includes obligations to comply with HIPAA.
+3. Define "Derivative Works" and "Contribution".
+4. Termination again patent action.
+5. Insert an attribution statement requirement for redistribution.
+6. Grant of patent rights, copyright, trade secret, and database rights.
+7. Users may apply a new license to their contributions, provided it is compatible with this license.
+
+### Comments:
+1. What is the difference between Contributions and Derivative Works? Based on my understanding, a user’s modification can be seen as both a Contribution and a Derivative Work.
+2. Why the patent granting is not perpetual.
+3. How to claim "[AUTHOR(S)]; Copyright [YEAR] [LICENSOR NAME]. Licensed with permission." in model weights?
+
+
+
+
