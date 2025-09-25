@@ -2,7 +2,7 @@
 [OSI License Review List September 2025 Archives](https://lists.opensource.org/pipermail/license-review_lists.opensource.org/2025-September/subject.html)
 
 ### Author
-[Marvin Barksdale](https://www.linkedin.com/in/marvin-barksdale/)
+[Marvin Barksdale](https://www.linkedin.com/in/marvin-barksdale/) from Mass General Brigham
 
 ### Date
 19 Sep 2025
@@ -219,8 +219,9 @@ END OF TERMS AND CONDITIONS
 
 ### Comments:
 1. What is the difference between Contributions and Derivative Works? Based on my understanding, a user’s modification can be seen as both a Contribution and a Derivative Work.
-2. Why the patent granting is not perpetual.
+2. Why the patent granting is not perpetual and why non-patent rights granting w/o being "sublicensable".
 3. How to claim "[AUTHOR(S)]; Copyright [YEAR] [LICENSOR NAME]. Licensed with permission." in model weights?
+
 
 
 
