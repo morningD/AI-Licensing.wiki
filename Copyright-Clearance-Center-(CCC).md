@@ -12,8 +12,7 @@ The **Copyright Clearance Center (CCC)** is a U.S. organization that facilitates
 * It helps organizations legally reuse copyrighted works (e.g. journal articles, books, images) through permissions services, reprints, and institutional licenses.
 * It offers products like RightsLink for automated permission handling, RightFind for content search and licensing workflows, and the Annual Copyright License (ACL) for broader institutional reuse rights.
 
----
-### A comparison between **Copyright Clearance Center (CCC)** services and **open licensing models** like Creative Commons (CC):
+## A comparison between **Copyright Clearance Center (CCC)** services and **open licensing models** like Creative Commons (CC):
 
 
 ## 🔹 1. Rights & Access Model
@@ -30,7 +29,6 @@ The **Copyright Clearance Center (CCC)** is a U.S. organization that facilitates
   * Access is **free** (or nearly free), with conditions like attribution, non-commercial use, or share-alike.
   * Rights are **granted upfront**, without needing intermediaries.
 
----
 
 ## 🔹 2. Target Audience
 
@@ -44,7 +42,6 @@ The **Copyright Clearance Center (CCC)** is a U.S. organization that facilitates
   * Individual creators, open-source developers, open-science communities.
   * Encourages **sharing and collaboration** without transaction costs.
 
----
 
 ## 🔹 3. Legal/Practical Role
 
@@ -58,12 +55,13 @@ The **Copyright Clearance Center (CCC)** is a U.S. organization that facilitates
   * A **legal framework** that creators use to predefine how their works can be reused.
   * Eliminates the need for intermediaries.
 
----
 
 ✅ **In short**:
 
 * **CCC = permissions clearinghouse for closed/proprietary content** (pay-to-reuse).
 * **Open licenses = pre-granted permissions for open sharing and reuse** (free, with conditions).
+
+---
 
 ## Annual Copyright License
 The Annual Copyright License (ACL) is a blanket license offered by the Copyright Clearance Center (CCC) that allows organizations (companies, universities, research labs, etc.) to reuse copyrighted content throughout the year without seeking permission for each instance.
