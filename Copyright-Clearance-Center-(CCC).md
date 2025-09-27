@@ -65,3 +65,13 @@ The **Copyright Clearance Center (CCC)** is a U.S. organization that facilitates
 * **CCC = permissions clearinghouse for closed/proprietary content** (pay-to-reuse).
 * **Open licenses = pre-granted permissions for open sharing and reuse** (free, with conditions).
 
+## Annual Copyright License
+The Annual Copyright License (ACL) is a blanket license offered by the Copyright Clearance Center (CCC) that allows organizations (companies, universities, research labs, etc.) to reuse copyrighted content throughout the year without seeking permission for each instance.
+
+## 🔹 Example of What It Allows
+With an ACL, a company researcher could:
+* Email an Elsevier article PDF to their project team.
+* Include figures from a Wiley paper in an internal report.
+* Archive reference articles in a shared knowledge base.
+* All without needing to pay per-use or get case-by-case approvals, because the license covers these actions for the year.
+
