@@ -1,3 +1,8 @@
+## Readings:
+[Responsible AI Starts with Licensing](https://journals.library.columbia.edu/index.php/lawandarts/article/view/13922/7687)
+
+[Annual Copyright License](https://www.copyright.com/solutions-annual-copyright-license/)
+
 ## (Gen By ChatGPT)
 
 The **Copyright Clearance Center (CCC)** is a U.S. organization that facilitates the licensing and reuse of copyrighted content for businesses, academic institutions, and publishers.
