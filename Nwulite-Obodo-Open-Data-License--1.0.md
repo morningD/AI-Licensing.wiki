@@ -142,7 +142,11 @@ Section 7 - Interpretation
 7.4. Nothing in this License constitutes or may be interpreted as a limitation upon, or waiver of, any privileges and immunities that apply to the Dataset Provider(s) or Dataset Recipient(s), including from the legal processes of any jurisdiction or authority.
 ```
 
-Features
-
+## Features  
+- Built on the **Creative Commons CC-BY-SA License** (e.g., *“Adapted Material”*, *“ShareAlike”*).  
+- Grants rights to the *Licensed Material* and *Adapted Material* **only to individuals who are citizens or residents of [Developing Countries](https://datatopics.worldbank.org/world-development-indicators/the-world-by-income-and-region.html)**, excluding companies headquartered outside of developing countries.  
+- Defines *“Results”* (i.e., models trained using the licensed data) as *Adapted Material*, thereby bringing them under the scope of this license.  
+- Clarifies that this license does **not apply to, nor impose restrictions on, any part of the Licensed Material** covered by Exceptions and Limitations (Clause 2.1.2).  
+- Provides **automatic downstream licensing** (Clauses 2.1.3 and 2.1.4).  
 
 
