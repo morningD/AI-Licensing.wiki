@@ -144,9 +144,24 @@ Section 7 - Interpretation
 
 ## Features  
 - Built on the **Creative Commons CC-BY-SA License** (e.g., *“Adapted Material”*, *“ShareAlike”*).  
-- Grants rights to the *Licensed Material* and *Adapted Material* **only to individuals who are citizens or residents of [Developing Countries](https://datatopics.worldbank.org/world-development-indicators/the-world-by-income-and-region.html)**, excluding companies headquartered outside of developing countries.  
+- Grants royalty-free rights to the *Licensed Material* and *Adapted Material* **only to individuals who are citizens or residents of [Developing Countries](https://datatopics.worldbank.org/world-development-indicators/the-world-by-income-and-region.html)**, excluding companies headquartered outside of developing countries. All other recipients are subject to Clause 3.3, which requires them to transfer or share the benefits derived from using or sharing the *Licensed Material* and *Adapted Material*. In such cases, the Dataset Provider may also charge royalty fees (Clause 2.2.3).
 - Defines *“Results”* (i.e., models trained using the licensed data) as *Adapted Material*, thereby bringing them under the scope of this license.  
 - Clarifies that this license does **not apply to, nor impose restrictions on, any part of the Licensed Material** covered by Exceptions and Limitations (Clause 2.1.2).  
-- Provides **automatic downstream licensing** (Clauses 2.1.3 and 2.1.4).  
+- Provides **automatic downstream licensing** (Clauses 2.1.3 and 2.1.4).
+- This license may terminate five(5) years after the licensee’s country of residence is reclassified as no longer a developing country (Clause 5.4). However, Adapted Materials created prior to that reclassification remain compliant with this clause.  
 
-
+## Comments
+- This license is clearly **not OSD-compliant**.  
+- The definition of **"Data"** is missing.  
+- The definition of **Adapted Material** does not clearly cover derivative model (e.g., models trained on Licensed Material), which could allow bypassing restrictions.  
+- The definition of **"Use"** is bound only to "Licensed Material," yet later it is applied to Adapted Material in the rights grant — leading to inconsistency.  
+- There is a potential inconsistency between **Clause 2.1.1**, which grants a royalty-free license to all Data Recipients, and **Clause 2.2.3**, which reserves the right for Dataset Provider(s) to collect royalties from Data Recipients who are not residents of developing countries. This overlap may create confusion and should be clarified.  
+- There are multiple **typographical issues**, including:  
+```
+“Term and Terminations” → “Term and Termination”
+“Developing country n Developing country” → “Developing country” 
+“Exceptions and Limitationsincludes” → add space 
+“an Developing country” → “a Developing country” 
+“non- infringement” → “non-infringement” 
+“re- classification” → “reclassification”
+```
