@@ -7,6 +7,8 @@
 [Dataset License](https://github.com/morningD/AI-Licensing/wiki/Dataset-License)
   * [Nwulite Obodo Open Data License 1.0](https://github.com/morningD/AI-Licensing/wiki/Nwulite-Obodo-Open-Data-License--1.0)
 
+[AI‐related Software Licenses](https://github.com/morningD/AI-Licensing/wiki/AI%E2%80%90related-Software-Licenses)
+
 [Model Openness Framework](https://github.com/morningD/AI-Licensing/wiki/Model-Openness-Framework)
 
 [Copyright Clearance Center (CCC)](https://github.com/morningD/AI-Licensing/wiki/Copyright-Clearance-Center-(CCC))
