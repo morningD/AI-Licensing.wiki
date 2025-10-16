@@ -47,3 +47,11 @@ The interactive design of this product is protected by appearance patent.
 2. Conflicts with the [OSD](https://opensource.org/osd): 
 - The logo removal prohibition conflicts with OSD #3 (Derived Works), which guarantees the right to modify.
 - The multi-tenant service restriction conflicts with OSD #6 (No Discrimination Against Fields of Endeavor), which forbids limiting use in specific business contexts.
+
+3. It reads like a "crayon license",
+
+`A "crayon license" is a license obviously produced by a non-legal-professional, which has obvious faults that a legal professional would know to avoid. The name comes from a Monty Python sketch in which a man presents a cat license which is a dog license with the word dog crossed out and "cat" written in, in crayon. This license is unique in that it is not only a crayon license, but includes a concatenation of other crayon licenses, along with some that have legal solidity.`
+
+`The problem with producing licenses this way is that the sole purpose of a license is to be enforced in court, either by the licensor in a complaint, or, more likely for this one: by the recipient in their defense. The amateur nature of the license text means that the recipient can not count on the court parsing the license as they would expect. Thus, the creators of such licenses do a disservice to the community.`
+
+
