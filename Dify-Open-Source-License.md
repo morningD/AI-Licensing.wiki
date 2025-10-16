@@ -54,4 +54,4 @@ The interactive design of this product is protected by appearance patent.
 
 `The problem with producing licenses this way is that the sole purpose of a license is to be enforced in court, either by the licensor in a complaint, or, more likely for this one: by the recipient in their defense. The amateur nature of the license text means that the recipient can not count on the court parsing the license as they would expect. Thus, the creators of such licenses do a disservice to the community.`
 
-
+4. The initial version described this license as a combination of MIT and Apache-2.0, but the reference to MIT was later removed without explanation.
