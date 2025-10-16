@@ -1,9 +1,16 @@
-### Readings:
+### Readings
 [Dify Open Source License](https://github.com/langgenius/dify/blob/main/LICENSE)
 
 [Dify Open Source License (Initial Version)](https://github.com/langgenius/dify/blob/db896255d625e2418787f1b53f0dac091c57df1e/LICENSE)
 
 [Dify.AI: 46,558 Lines of Code, Fully Open Source](https://dify.ai/blog/dify-open-source)
+
+
+### Author
+LangGenius
+
+### Date
+Mar 28, 2025
 
 ### License Text
 ```
@@ -31,12 +38,12 @@ The interactive design of this product is protected by appearance patent.
 © 2025 LangGenius, Inc.
 ```
 
-### Features:
+### Features
 - Based on the Apache-2.0 License but includes additional conditions.
 - Prohibits using Dify to operate as a SaaS or multi-tenant service.
 - Contains an advertising-style clause requiring the display of Dify’s logo in the frontend when applicable.
 
-### Comments:
+### Comments
 1. Direct violation of the Apache Software Foundation (ASF) license reuse policy:
 [May I re-use (and modify) the Apache License 2.0 itself?](https://www.apache.org/foundation/license-faq.html#mod-license)
 
