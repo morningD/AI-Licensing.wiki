@@ -44,6 +44,6 @@ The interactive design of this product is protected by appearance patent.
 
 `Also, you cannot use 'Apache' in the name of the modified license. Names like "Apache License with such-and-such clause", for example, are not acceptable, as they cause confusion.`
 
-2. Conflicts with the OSD: 
+2. Conflicts with the [OSD](https://opensource.org/osd): 
 - The logo removal prohibition conflicts with OSD #3 (Derived Works), which guarantees the right to modify.
 - The multi-tenant service restriction conflicts with OSD #6 (No Discrimination Against Fields of Endeavor), which forbids limiting use in specific business contexts.
