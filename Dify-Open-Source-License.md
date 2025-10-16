@@ -1,3 +1,9 @@
+### Readings:
+[Dify Open Source License](https://github.com/langgenius/dify/blob/main/LICENSE)
+
+[Dify Open Source License (Initial Version)](https://github.com/langgenius/dify/blob/db896255d625e2418787f1b53f0dac091c57df1e/LICENSE)
+
+[Dify.AI: 46,558 Lines of Code, Fully Open Source](https://dify.ai/blog/dify-open-source)
 
 ### License Text
 ```
@@ -24,3 +30,20 @@ The interactive design of this product is protected by appearance patent.
 
 © 2025 LangGenius, Inc.
 ```
+
+### Features:
+- Based on the Apache-2.0 License but includes additional conditions.
+- Prohibits using Dify to operate as a SaaS or multi-tenant service.
+- Contains an advertising-style clause requiring the display of Dify’s logo in the frontend when applicable.
+
+### Comments:
+1. Direct violation of the Apache Software Foundation (ASF) license reuse policy:
+[May I re-use (and modify) the Apache License 2.0 itself?](https://www.apache.org/foundation/license-faq.html#mod-license)
+
+`This means that the terms 'Apache License', 'Apache', and any similar references to the ASF cannot appear in your modified license, other than to state that it differs from the original.`
+
+`Also, you cannot use 'Apache' in the name of the modified license. Names like "Apache License with such-and-such clause", for example, are not acceptable, as they cause confusion.`
+
+2. Conflicts with the OSD: 
+- The logo removal prohibition conflicts with OSD #3 (Derived Works), which guarantees the right to modify.
+- The multi-tenant service restriction conflicts with OSD #6 (No Discrimination Against Fields of Endeavor), which forbids limiting use in specific business contexts.
