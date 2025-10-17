@@ -9,6 +9,7 @@
 
 [AI‐related Software Licenses](https://github.com/morningD/AI-Licensing/wiki/AI%E2%80%90related-Software-Licenses)
   * [Dify Open Source License](https://github.com/morningD/AI-Licensing/wiki/Dify-Open-Source-License)
+  * [P‐EADCA Universal Waiver License](https://github.com/morningD/AI-Licensing/wiki/P%E2%80%90EADCA-Universal-Waiver-License)
 
 [Model Openness Framework](https://github.com/morningD/AI-Licensing/wiki/Model-Openness-Framework)
 
