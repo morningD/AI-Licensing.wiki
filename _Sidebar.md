@@ -14,3 +14,5 @@
 [Model Openness Framework](https://github.com/morningD/AI-Licensing/wiki/Model-Openness-Framework)
 
 [Copyright Clearance Center (CCC)](https://github.com/morningD/AI-Licensing/wiki/Copyright-Clearance-Center-(CCC))
+
+[SPDX License List matching guidelines and templates](https://github.com/spdx/license-list-XML/blob/main/DOCS/license-matching-guidelines-and-templates.md)
