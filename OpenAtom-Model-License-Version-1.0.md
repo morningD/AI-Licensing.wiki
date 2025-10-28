@@ -249,11 +249,11 @@ apply to the interpretation of this License.
 
 3. There are two ambiguities in Section 2.1. It states, `except as stated in Section 2.2 of this section where the license is revoked.` First, the phrase `this section` could ambiguously refer to either Section 2.1 or Section II. Second, Section 2.2 does not specify the conditions under which the license may be revoked; instead, it states that the license may be terminated due to legal action related to patent infringement.
 
-4. In Section 2.1 and the remaining sections, the term “distribution” should be coded as “Distribution” to align with the defined term.
+4. In Section 2.1 and the remaining sections, the term `distribution` should be coded as `Distribution` to align with the defined term.
 
 5. Section 3.1 imposes different conditions depending on the distribution method (Hosted Service or otherwise), which appears to violate OSD #6 by discriminating against certain fields of endeavor. Moreover, clause 3.1 4) `You shall be solely responsible for compliance with applicable law, regulation, and procedure and shall not use the Model, Derivatives of the Model, and the Complementary Material for any unlawful purposes under applicable law.` — overlaps with the disclaimer section and adds unnecessary friction.
 
-6. Section 3.2 states that the licensee may “provide additional or different license terms and conditions for reproduction and distribution of Your modifications, or for such Derivatives of the Model as a whole.” However, this wording could imply that the licensee is permitted to relicense the entire derivative work, including portions belonging to the original work, even if the new license contains terms that conflict with the original license.
+6. Section 3.2 states that the licensee may `provide additional or different license terms and conditions for reproduction and distribution of Your modifications, or for such Derivatives of the Model as a whole.` However, this wording could imply that the licensee is permitted to relicense the entire derivative work, including portions belonging to the original work, even if the new license contains terms that conflict with the original license.
 
 7. Section 4 states that `Licensor claims no rights in the Output,` but later adds that `No use of the Output can contravene any provisions as stated in this License.` This appears contradictory. Moreover, based on the license’s intent, the Output does not need to fall within the scope of this license.
 
