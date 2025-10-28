@@ -3,6 +3,12 @@
 
 [OpenAtom Legal Community](https://openatom.cn/law/licence)
 
+### Author
+OpenAtom Foundation
+
+### Date
+25 Sep 2024
+
 ### License Text (English)
 ```
 OpenAtom Model License, Version 1.0
