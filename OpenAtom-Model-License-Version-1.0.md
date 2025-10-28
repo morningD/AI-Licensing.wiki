@@ -4,7 +4,7 @@
 [OpenAtom Legal Community](https://openatom.cn/law/licence)
 
 ### Author
-OpenAtom Foundation
+[OpenAtom Foundation](https://www.openatom.org/)
 
 ### Date
 25 Sep 2024
@@ -230,3 +230,19 @@ English version shall have the same legal effect. The Chinese version shall prev
 provided that the laws of China (including the laws of Hong Kong, Macao and Taiwan)
 apply to the interpretation of this License.
 ```
+
+---
+
+### Features
+1. It is bilingual (Chinese and English).
+2. The grant of rights covers model derivatives (including distillation) and data used for training, pretraining, or evaluation.
+3. It adopts Apache-2.0–style definitions of Contributor and Contribution.
+4. The grant of rights is irrevocable and sublicensable.
+5. It does not explicitly identify itself as an Open Source license.
+6. The definition of Distribution includes activities involving remote access and hosted services.
+
+### My Comments
+1. The “License” definition states that `The steward of the License is the OpenAtom Foundation, which reserves the right to modify and release new version(s) of this License.` However, it does not specify whether licensees may continue using previous versions, potentially creating uncertainty if the steward updates the terms unilaterally.
+
+2. The definition of “Licensor” states that it means `the intellectual property right owner(s) of the Model and the Complementary Material,` with the Complementary Material including Data. However, in most cases of AI model training, the model owner may not fully own the IPRs to the pretraining Data. This creates ambiguity in practice as to whether the Data owners are also considered Licensors.
+
