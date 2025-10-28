@@ -260,3 +260,5 @@ apply to the interpretation of this License.
 8. Section 4.6 states that the 30-day cure clause depends on receiving `reasonable written notice by any intellectual property right holders.` However, it is unclear how a user could identify all relevant IP holders or verify compliance. The involvement of multiple licensors could make reinstatement practically impossible. This provision is also problematic in the context of sublicensing—for example, a sublicensor may be one of the IP holders and could fulfill the notice requirement unilaterally, leading to potential inconsistencies or unfair enforcement.
 
 9. In Section 4.6, `you/your` should be capitalized as `You/Your` for consistency with defined terms.
+
+10. Regarding Section 4.7, it is unclear which language version should govern interpretation when a product from a Chinese company released under this license is exported to the United States.
