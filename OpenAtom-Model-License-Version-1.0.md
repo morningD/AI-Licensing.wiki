@@ -261,4 +261,4 @@ apply to the interpretation of this License.
 
 9. In Section 4.6, `you/your` should be capitalized as `You/Your` for consistency with defined terms.
 
-10. Regarding Section 4.7, it is unclear which language version should govern interpretation when a product from a Chinese company released under this license is exported to the United States.
+10. Regarding Section 4.7, it is unclear which language version governs interpretation when a product from a Chinese company released under this license is exported to the United States. Also, it is unclear how this applies to subsequent sublicenses, such as when a Chinese user downloads and uses that product.
