@@ -2,6 +2,7 @@
 
 [Model Licenses](https://github.com/morningD/AI-Licensing/wiki/Model-Licenses)
   * [OpenMDW License Agreement v1.0](https://github.com/morningD/AI-Licensing/wiki/OpenMDW-License-Agreement-v1.0)
+  * [OpenAtom Model License Version 1.0](https://github.com/morningD/AI-Licensing/wiki/OpenAtom-Model-License-Version-1.0)
   * [MGB Open Source License 1.0](https://github.com/morningD/AI-Licensing/wiki/MGB-Open-Source-License-1.0)
 
 [Dataset License](https://github.com/morningD/AI-Licensing/wiki/Dataset-License)
