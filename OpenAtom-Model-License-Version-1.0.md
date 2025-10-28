@@ -248,3 +248,5 @@ apply to the interpretation of this License.
 2. The definition of “Licensor” states that it means `the intellectual property right owner(s) of the Model and the Complementary Material` with the Complementary Material including Data. However, in most cases of AI model training, the model owner may not fully own the IPRs to the pretraining Data. This creates ambiguity in practice as to whether the Data owners are also considered Licensors.
 
 3. There are two ambiguities in Section 2.1. It states, `except as stated in Section 2.2 of this section where the license is revoked.` First, the phrase `this section` could ambiguously refer to either Section 2.1 or Section II. Second, Section 2.2 does not specify the conditions under which the license may be revoked; instead, it states that the license may be terminated due to legal action related to patent infringement.
+
+4. In Section 2.1 and the remaining sections, the term “distribution” should be capitalized as “Distribution” to align with the defined term.
