@@ -74,3 +74,11 @@ Variants:
           is, it is solely to the extent necessary to facilitate such
           interfacing.
 ```
+
+| Definitions             | Meaning                            | Example                                  |
+| ----------------------- | ---------------------------------- | ---------------------------------------- |
+| **Source**              | Editable design documentation      | KiCad schematics, PCB layouts, CAD files |
+| **Product**             | Physical hardware made from Source | Assembled OpenBot Controller board       |
+| **Modified Work**       | Derivative of the Source           | Version with added Bluetooth module      |
+| **Available Component** | Off-the-shelf part used in Product | STM32 chip, Wi-Fi module                 |
+| **External Material**   | Separate, unrelated resource       | KiCad software, user manuals, website    |
