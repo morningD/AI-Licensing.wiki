@@ -18,7 +18,6 @@ Andrew Katz
 Mar 2020
 Jan 2021 (OSI-approved)
 
-but excluding Available Components contained in it or External Material
 
 ### Features (Gen by AI)
 
