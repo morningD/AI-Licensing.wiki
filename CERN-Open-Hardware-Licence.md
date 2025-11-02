@@ -16,5 +16,44 @@ Andrew Katz
 
 ### Date
 Mar 2020
+Jan 2021 (OSI-approved)
 
+but excluding Available Components contained in it or External Material
 
+### Features
+| Variant        | Full name             | Type            | Analogy (software) | Description                                                                                            |
+| -------------- | --------------------- | --------------- | ------------------ | ------------------------------------------------------------------------------------------------------ |
+| **CERN-OHL-P** | *Permissive*          | Permissive      | MIT / Apache 2.0   | Anyone can modify, redistribute, and relicense; no obligation to open derivatives.                     |
+| **CERN-OHL-W** | *Weakly Reciprocal*   | Weak copyleft   | LGPL               | Must share back modifications to the licensed parts, but other parts of the product (i.e., **Available Components or External Material**) can remain closed. |
+| **CERN-OHL-S** | *Strongly Reciprocal* | Strong copyleft | GPL                | Any product or design incorporating OHL-S material (excluding **Available Components**) must have its full source released under OHL-S.     |
+
+```
+  1.7 'Available Component' means any part, sub-assembly, library or
+      code which:
+
+       a) is licensed to You as Complete Source under a Compatible
+          Licence; or
+
+       b) is available, at the time a Product or the Source containing
+          it is first Conveyed, to You and any other prospective
+          licensees
+
+            i) as a physical part with sufficient rights and
+               information (including any configuration and
+               programming files and information about its
+               characteristics and interfaces) to enable it either to
+               be Made itself, or to be sourced and used to Make the
+               Product; or
+           ii) as part of the normal distribution of a tool used to
+               design or Make the Product.
+
+  1.8 'External Material' means anything (including Source) which:
+
+       a) is only combined with Covered Source in such a way that it
+          interfaces with the Covered Source using a documented
+          interface which is described in the Covered Source; and
+
+       b) is not a derivative of or contains Covered Source, or, if it
+          is, it is solely to the extent necessary to facilitate such
+          interfacing.
+```
