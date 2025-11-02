@@ -20,7 +20,25 @@ Jan 2021 (OSI-approved)
 
 but excluding Available Components contained in it or External Material
 
-### Features
+### Features (Gen by AI)
+
+CERN-OHL v2 explicitly covers both:
+
+* Source (Design Documentation): schematic files, PCB layouts, HDL, CAD, or any documentation needed to make or modify the hardware.
+* Products: physical items made or manufactured from that documentation.
+
+CERN-OHL v2 explicitly includes a patent license: 
+
+Contributors grant users permission to make, use, and distribute Products covered by their patents, to the extent necessary to exercise the licensed rights.
+It also clarifies that trademarks are not licensed — users cannot imply endorsement by the original author.
+
+Variants: 
+
+* P (Permissive)
+* W (Weak copyleft)
+* S (Strong copyleft)
+
+
 | Variant        | Full name             | Type            | Analogy (software) | Description                                                                                            |
 | -------------- | --------------------- | --------------- | ------------------ | ------------------------------------------------------------------------------------------------------ |
 | **CERN-OHL-P** | *Permissive*          | Permissive      | MIT / Apache 2.0   | Anyone can modify, redistribute, and relicense; no obligation to open derivatives.                     |
