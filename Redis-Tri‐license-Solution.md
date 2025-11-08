@@ -12,7 +12,6 @@
 
 ---
 
-
 ### Background (Gen By ChatGPT)
 
 Version | 7.2 and earlier | 7.4 | 8+
@@ -26,6 +25,24 @@ RSALv2 | No | Low (non-copyleft) | Prohibits providing software’s functionalit
 SSPLv1 | No | High (strong copyleft for services) | If you offer the software (or derivative) as a service, must release full service source. | Very high risk if hosting; likely need commercial license.
 AGPLv3 | Yes | High (copyleft + network clause) | If you modify and distribute, or let users interact over network, must release source. | Moderate to high risk for service use; internal use less risky.
 
+
+### 🧩 Key Differences: SSPL v1 vs GPL v3
+
+Aspect | GPL v3 | SSPL v1
+-- | -- | --
+Created by | Free Software Foundation | MongoDB, Inc. (2018)
+Base text | N/A | **GPL v3 with modified Section 13**
+Intent | Protect user freedoms on code distribution | Prevent unreciprocated cloud commercialization
+Main change | N/A | Adds “as a service” clause requiring full service-stack source release
+Result | OSI-approved open source license | Source-available, not open source
+
+
+`
+13. Offering the Program as a Service.
+If you make the functionality of the Program or a modified version available to third parties as a service, you must make the Service Source Code available via network download to everyone at no charge, under the terms of this License. Making the functionality of the Program or modified version available to third parties as a service includes, without limitation, enabling third parties to interact with the functionality of the Program or modified version remotely through a computer network, offering a service the value of which entirely or primarily derives from the value of the Program or modified version, or offering a service that accomplishes for users the primary purpose of the Program or modified version.`
+
+`“Service Source Code” means the Corresponding Source for the Program or the modified version, and the Corresponding Source for all programs that you use to make the Program or modified version available as a service, including, without limitation, management software, user interfaces, application program interfaces, automation software, monitoring software, backup software, storage software and hosting software, all such that a user could run an instance of the service using the Service Source Code you make available.
+`
 
 ### 🕰 Key Milestones
 
