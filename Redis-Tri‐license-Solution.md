@@ -2,9 +2,11 @@
 
 [Redis Legal Hub](https://redis.io/legal/licenses/)
 
-[Server Side Public License](https://www.mongodb.com/legal/licensing/server-side-public-license)
+[Server Side Public License (SSPL)](https://www.mongodb.com/legal/licensing/server-side-public-license)
 
 [Redis Source Available License 2.0 (RSALv2) Agreement](https://redis.io/legal/rsalv2-agreement/)
+
+[GNU Affero General Public License (AGPL)](https://www.gnu.org/licenses/agpl-3.0.en.html)
 
 [Redis Adopts Dual Source-Available Licensing](https://redis.io/blog/redis-adopts-dual-source-available-licensing/)
 
