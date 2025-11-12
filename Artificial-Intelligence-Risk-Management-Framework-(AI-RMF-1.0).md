@@ -1,3 +1,14 @@
+### Readings:
+
+[AI Risk Management Framework | NIST](https://www.nist.gov/itl/ai-risk-management-framework)
+
+[什麼是ISO 42001？人工智慧管理系統(AIMS) 的全面指南](https://linchew.com/2024/04/iso-iec-42001/)
+
+
+### AI RMF Core
+
+<img width="718" height="606" alt="image" src="https://github.com/user-attachments/assets/59c8db21-f218-4233-9461-c0def751634d" />
+
 ### 🧭 Overview: The Four Functions of NIST AI RMF 1.0
 Function | Core Purpose | Typical Actions | Key Outputs
 -- | -- | -- | --
@@ -71,3 +82,59 @@ Then feedback improves governance and mapping in the next cycle.
 | **MEASURE** | How well does it perform, and what risks exist?         |
 | **MANAGE**  | What do we do about those risks, and how do we improve? |
 
+----
+## Examples
+
+### 🧭 1. GOVERN — “Set the rules and accountability”
+### 🏥 Example: Hospital deploying an AI diagnostic tool
+Scenario: A hospital wants to use an AI model to detect pneumonia from chest X-rays.
+
+GOVERN actions:
+* Create an AI Oversight Committee responsible for approval and auditing of all AI systems.
+* Define roles and accountability: radiology director approves datasets, compliance officer monitors data privacy.
+* Document an AI Risk Policy: all AI systems must undergo fairness testing and clinical validation before deployment.
+* Establish incident-reporting and escalation procedures if AI recommendations conflict with medical judgment.
+
+📘 Outcome: The hospital has clear policies and governance to manage clinical AI risks before touching any patient data.
+
+
+### 🗺️ 2. MAP — “Understand what you’re building and its context”
+### 💰 Example: Bank developing a loan approval model
+Scenario: A bank builds an ML model to automate credit-risk scoring.
+
+MAP actions:
+* Define the intended use: support (not replace) human loan officers.
+* Identify stakeholders: loan applicants, compliance teams, regulators.
+* Record data provenance: income, employment, credit history; all collected under consumer-consent laws.
+* Assess potential harms: algorithmic bias could unfairly reject minority applicants.
+* Identify external dependencies: use of a third-party dataset or model.
+
+📘 Outcome: The bank has a full contextual understanding of who might be affected and how — before the model is launched.
+
+### 📏 3. MEASURE — “Test and monitor performance and risk”
+### 🧬 Example: AI drug-discovery startup
+Scenario: An AI model generates new molecular structures for potential drugs.
+
+MEASURE actions:
+
+* Quantitatively evaluate model accuracy and reproducibility using benchmark datasets.
+* Perform bias testing — ensure model performance is not skewed toward specific chemical classes.
+* Measure robustness — test how minor data perturbations affect outcomes.
+* Conduct interpretability analysis — ensure chemists can trace why certain molecules are prioritized.
+* Evaluate privacy and data leakage risks for sensitive biomedical datasets.
+
+📘 Outcome: Reliable evidence that the model works as intended and that risks are quantified.
+
+
+### 🔄 4. MANAGE — “Respond and continuously improve”
+### 🎨 Example: Generative AI image platform
+Scenario: A startup runs a text-to-image model for public use.
+
+MANAGE actions:
+* Implement content-filtering and moderation pipelines to reduce harmful or illegal outputs.
+* When new misuse patterns appear (e.g., deepfakes or copyright claims), update risk registers and retrain models.
+* Maintain user-feedback and reporting mechanisms — e.g., “Report harmful output.”
+* Communicate updates transparently (changelogs, model cards).
+* Periodically re-evaluate risks and feed insights back into the GOVERN function.
+
+📘 Outcome: The company manages emerging risks dynamically and keeps trust with users.
