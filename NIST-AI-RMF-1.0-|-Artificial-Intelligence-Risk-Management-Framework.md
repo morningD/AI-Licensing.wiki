@@ -9,6 +9,9 @@
 
 <img width="718" height="606" alt="image" src="https://github.com/user-attachments/assets/59c8db21-f218-4233-9461-c0def751634d" />
 
+---
+(Gen By ChatGPT)
+
 ### 🧭 Overview: The Four Functions of NIST AI RMF 1.0
 Function | Core Purpose | Typical Actions | Key Outputs
 -- | -- | -- | --
