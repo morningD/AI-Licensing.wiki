@@ -28,29 +28,46 @@ Key outcomes:
 
 📘 MAP = “Context awareness” — no responsible AI without understanding where it operates.
 
-### 📏 3. MEASURE — “Test and monitor performance and risk”
-🧬 Example: AI drug-discovery startup
-Scenario: An AI model generates new molecular structures for potential drugs.
-MEASURE actions:
-* Quantitatively evaluate model accuracy and reproducibility using benchmark datasets.
-* Perform bias testing — ensure model performance is not skewed toward specific chemical classes.
-* Measure robustness — test how minor data perturbations affect outcomes.
-* Conduct interpretability analysis — ensure chemists can trace why certain molecules are prioritized.
-* Evaluate privacy and data leakage risks for sensitive biomedical datasets.
+### 📏 3. MEASURE — “Assess what matters”
+Once the system and its context are understood, the MEASURE function focuses on quantifying or qualitatively evaluating its trustworthiness and risk.
+Key outcomes:
+* Establish measurable indicators for reliability, fairness, privacy, explainability, safety, etc.
+* Use testing, auditing, and validation to identify issues.
+* Collect both technical and sociotechnical evidence (e.g., bias tests, human feedback).
+* Evaluate the system throughout its lifecycle — not just pre-release.
 
-📘 Outcome: Reliable evidence that the model works as intended and that risks are quantified.
+📘 MEASURE = “Evidence-based accountability.”
+### 🔄 4. MANAGE — “Act on what you find”
+The MANAGE function focuses on taking concrete steps to mitigate and communicate identified risks.
+Key outcomes:
+* Develop mitigation plans and prioritize critical risks.
+* Update or retrain models when risks emerge.
+* Maintain incident response, post-deployment monitoring, and feedback channels.
+* Communicate risk status and mitigation actions transparently.
 
-### 🔄 4. MANAGE — “Respond and continuously improve”
-🎨 Example: Generative AI image platform
-Scenario: A startup runs a text-to-image model for public use.
-MANAGE actions:
-* Implement content-filtering and moderation pipelines to reduce harmful or illegal outputs.
-* When new misuse patterns appear (e.g., deepfakes or copyright claims), update risk registers and retrain models.
-* Maintain user-feedback and reporting mechanisms — e.g., “Report harmful output.”
-* Communicate updates transparently (changelogs, model cards).
-* Periodically re-evaluate risks and feed insights back into the GOVERN function.
+📘 MANAGE = “Close the loop.” Risk management is continuous.
 
-📘 Outcome: The company manages emerging risks dynamically and keeps trust with users.
+### 🔁 Relationship among the four
+These functions are not linear — they form a dynamic, iterative cycle:
 
+GOVERN → MAP → MEASURE → MANAGE → (back to) GOVERN
 
+Each iteration strengthens the next:
+GOVERN sets policies →
+
+MAP identifies what to evaluate →
+
+MEASURE tests how well it performs →
+
+MANAGE responds and improves →
+
+Then feedback improves governance and mapping in the next cycle.
+
+### In short:
+| Function    | Key Question It Answers                                 |
+| ----------- | ------------------------------------------------------- |
+| **GOVERN**  | How do we organize and oversee AI risk?                 |
+| **MAP**     | What are we building, why, and who is affected?         |
+| **MEASURE** | How well does it perform, and what risks exist?         |
+| **MANAGE**  | What do we do about those risks, and how do we improve? |
 
