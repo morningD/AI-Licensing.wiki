@@ -73,4 +73,4 @@ display "Kimi K2" on the user interface of such product or service.
 
 ### My Comments
 * The last paragraph makes the license no longer an Open Source license because it introduces a commercial-use restriction and an advertising/branding requirement.
-
+* This license somewhat contradicts itself, as it initially states `without restriction` and `without limitation,` but the final paragraph specifies certain conditions.
