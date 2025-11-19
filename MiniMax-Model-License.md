@@ -141,10 +141,10 @@ associated with systemic discrimination or marginalization.
 
 ### My Comments
 * This license is clearly not OSD-compliant, it should be classified as a proprietary license.
-* There is no definition of “distribute”, leaving ambiguity around scenarios such as Model-as-a-Service (MaaS).
+* There is no definition of `distribute`, leaving ambiguity around scenarios such as Model-as-a-Service (MaaS).
 * The scope of “Model” is unclear, as its definition relies on an external link, which may change over time.
 * The granted limited license does not specify that it is irrevocable, creating uncertainty for downstream users.
-* The header refers to this doc as a “LICENSE”, while the main text refers to it as an “AGREEMENT”.
-* Distribution requirements mandate including the notice “Copyright © MiniMax. All Rights Reserved.”, this appears to contradict the concept of a copyright license, which normally grants rights rather than asserting exclusivity.
+* The header refers to this doc as a `LICENSE`, while the main text refers to it as an `AGREEMENT`.
+* Distribution requirements mandate including the notice `Copyright © MiniMax. All Rights Reserved.`, this appears to contradict the concept of a copyright license, which normally grants rights rather than asserting exclusivity.
 * The termination clause is extremely broad, applies to “any entity,” and covers both Model Materials and outputs, which may be overly expansive.
 * What is the purpose of stating that `You may add your own copyright statement to your modifications and may provide additional or different license terms for your modifications or derivative works as a whole, provided your use, reproduction, and distribution of the work complies with this Agreement` while simultaneously requiring users to retain the original license and an “All Rights Reserved” notice? This appears internally inconsistent.
