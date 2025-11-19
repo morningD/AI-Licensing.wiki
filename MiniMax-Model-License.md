@@ -142,7 +142,7 @@ associated with systemic discrimination or marginalization.
 ### My Comments
 * This license is clearly not OSD-compliant, it should be classified as a proprietary license.
 * There is no definition of `distribute`, leaving ambiguity around scenarios such as Model-as-a-Service (MaaS).
-* The scope of “Model” is unclear, as its definition relies on an external link, which may change over time.
+* The scope of “Model” is unclear, as its definition relies on an external link, which may change over time. Moreover, according to its GitHub repo, the code is licensed under MIT, yet the definition of Model Materials also includes source code, creating ambiguity about which parts are actually covered by this license.
 * The granted limited license does not specify that it is irrevocable, creating uncertainty for downstream users.
 * The header refers to this doc as a `LICENSE`, while the main text refers to it as an `AGREEMENT`.
 * Distribution requirements mandate including the notice `Copyright © MiniMax. All Rights Reserved.`, this appears to contradict the concept of a copyright license, which normally grants rights rather than asserting exclusivity.
