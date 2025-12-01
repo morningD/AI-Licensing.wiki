@@ -6,10 +6,8 @@
 
 [开放原子开发者大会——2023木兰开源大会成功举办](https://www.openatom.cn/journalism/detail/yXMemqkEpWdL)
 
-### Author:
-[OpenI](https://www.openi.org.cn/)
-
-Mulan Open Source Community
+### Authors:
+[OpenI](https://www.openi.org.cn/) and Mulan Open Source Community
 
 ### Date:
 Dec 2023
@@ -182,6 +180,13 @@ MERCHANTABILITY OR FIT FOR A PARTICULAR PURPOSE.
 Please check the Mulan - OpenI Model License for more details.
 ```
 
-
+### Features
+* The definition of derivative models includes models created through distillation.
+* The grant of rights covers supplementary materials such as code, scripts, and documentation.
+* The license explicitly states that it does not apply to data resources such as datasets.
+* It recommends acknowledging providers of computational resources.
+* It requires that the use of the model, derivative models, and generated content comply with applicable laws and protect personal privacy, and prohibits unlawful purposes, monopolistic behavior, and unfair competition.
+* Redistributions must retain the license file, copyright/trademark notices, and attribution statements.
+* The granted rights are irrevocable.
 
 
