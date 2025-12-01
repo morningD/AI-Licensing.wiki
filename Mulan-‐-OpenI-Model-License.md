@@ -189,4 +189,12 @@ Please check the Mulan - OpenI Model License for more details.
 * Redistributions must retain the license file, copyright/trademark notices, and attribution statements.
 * The granted rights are irrevocable.
 
+### Comments
+* Overall, this appears to be a well-written permissive model license.
+* I cannot find the English version of the license text, even though the document states that the license is bilingual.
+* The license is likely not OSD-compliant, as it requires compliance with “applicable law,” which may impose additional restrictions beyond the license terms themselves.
+* The recommended acknowledgment of computational resource providers seems unnecessary and somewhat out of scope for a software/model license.
+* The warranty disclaimer and liability limitation appear to be overbroad.
+* Possible typo: “不论修改与否，但您必须向接收者提供"本"的副本” likely should be “不论修改与否，但您必须向接收者提供"本**许可证**"的副本”.
+* I am concerned that the definition of “Contributor” is too narrow in the ML context. It requires a contributor to upload modifications and for those modifications to be received by the upstream licensor. This becomes awkward in modern ML ecosystems—for example, if someone develops an adapter or fine-tuning delta and publishes it, downstream users might not receive rights if the adapter author is not classified as a Contributor under the current definition.
 
