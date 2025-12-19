@@ -5,6 +5,7 @@
   * [OpenAtom Model License Version 1.0](https://github.com/morningD/AI-Licensing/wiki/OpenAtom-Model-License-Version-1.0)
   * [MGB Open Source License 1.0](https://github.com/morningD/AI-Licensing/wiki/MGB-Open-Source-License-1.0)
   * [MiniMax Model License](https://github.com/morningD/AI-Licensing/wiki/MiniMax-Model-License)
+  * [Modified MIT](https://github.com/morningD/AI-Licensing/wiki/Modified-MIT)
 
 [Dataset License](https://github.com/morningD/AI-Licensing/wiki/Dataset-License)
   * [Nwulite Obodo Open Data License 1.0](https://github.com/morningD/AI-Licensing/wiki/Nwulite-Obodo-Open-Data-License--1.0)
