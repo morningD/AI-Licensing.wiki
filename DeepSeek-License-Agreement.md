@@ -1,3 +1,30 @@
+### Readings
+[DeepSeek License FAQ](https://deepseeklicense.github.io/)
+
+[DeepSeek-V3-Base LICENSE-MODEL](https://huggingface.co/deepseek-ai/DeepSeek-V3-Base/blob/main/LICENSE-MODEL)
+
+[deepseek-ai/deepseek-moe-16b-base](https://huggingface.co/deepseek-ai/deepseek-moe-16b-base)
+
+
+[deepseek-ai/DeepSeek-V2](https://huggingface.co/deepseek-ai/DeepSeek-V2/tree/main)
+
+[deepseek-ai/DeepSeek-V2.5](https://huggingface.co/deepseek-ai/DeepSeek-V2.5)
+
+[deepseek-ai/deepseek-llm-7b-base](https://huggingface.co/deepseek-ai/deepseek-llm-7b-base)
+
+[deepseek-ai/deepseek-vl-1.3b-base](https://huggingface.co/deepseek-ai/deepseek-vl-1.3b-base)
+
+[deepseek-ai/Janus-Pro-7B](https://huggingface.co/deepseek-ai/Janus-Pro-7B)
+
+
+[deepseek-ai/deepseek-vl2](https://huggingface.co/deepseek-ai/deepseek-vl2)
+
+### Author
+DeepSeek AI
+
+### Date
+23 October 2023
+
 ### License Text
 ```
 DEEPSEEK LICENSE AGREEMENT
