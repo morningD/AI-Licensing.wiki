@@ -268,3 +268,7 @@ or psychological harm;
 against individuals or groups based on legally protected characteristics or 
 categories.
 ```
+
+### Features
+* It includes an attachment that sets out use-based restrictions, which makes it not OSD-compliant.
+* 
