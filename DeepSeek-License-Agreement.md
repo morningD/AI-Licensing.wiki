@@ -271,4 +271,5 @@ categories.
 
 ### Features
 * It includes an attachment that sets out use-based restrictions, which makes it not OSD-compliant.
-* 
+* The governing law is PRC laws.
+* The copyright and patent grants cover the Model, Complementary Material (source code and scripts), and Derivatives of the Model (including models created through distillation).
