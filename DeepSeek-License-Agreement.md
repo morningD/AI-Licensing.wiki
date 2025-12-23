@@ -279,5 +279,5 @@ categories.
 
 
 ### Comments
-* It is similar to the BigScience RAIL license, with the main difference being the removal of definitions for “Contributor” and “Contribution,” and it could likely be replaced by MG-BY-RAI.
+* It is similar to the [BigScience RAIL License](https://huggingface.co/spaces/bigscience/license), with the main difference being the removal of definitions for “Contributor” and “Contribution,” and it could likely be replaced by MG-BY-RAI.
 * It does not grant other intellectual property rights (e.g., database rights).
