@@ -270,6 +270,14 @@ categories.
 ```
 
 ### Features
-* It includes an attachment that sets out use-based restrictions, which makes it not OSD-compliant.
+* It includes an attachment that sets out copyleft use-based restrictions, which makes it not OSD-compliant.
 * The governing law is PRC laws.
-* The copyright and patent grants cover the Model, Complementary Material (source code and scripts), and Derivatives of the Model (including models created through distillation).
+* The copyright and patent grants cover the Model, Complementary Material (source code and scripts), and Derivatives of the Model (including models created through distillation) and irrvocable.
+* This license claims no rights in the Output.
+* “Distribution” includes API-based and web-based access to the Model or Derivatives of the Model (but excludes Output).
+* The license reserves the right for the licensor to impose updates or runtime restrictions, including remote restriction or termination.
+
+
+### Comments
+* It is similar to the BigScience RAIL license, with the main difference being the removal of definitions for “Contributor” and “Contribution,” and it could likely be replaced by MG-BY-RAI.
+* It does not grant other intellectual property rights (e.g., database rights).
