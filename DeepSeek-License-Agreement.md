@@ -19,6 +19,17 @@
 
 [deepseek-ai/deepseek-vl2](https://huggingface.co/deepseek-ai/deepseek-vl2)
 
+
+**Summary Table**
+
+| Product / Version                  | Source Code License | Model Weights License       | Commercial Use | Use Restrictions              |
+| ---------------------------------- | ------------------- | --------------------------- | -------------- | ----------------------------- |
+| DeepSeek-R1 series                 | MIT                 | MIT                         | Yes            | No non-technical restrictions |
+| DeepSeek-V3-0324                   | MIT                 | MIT                         | Yes            | No non-technical restrictions | 
+| DeepSeek-V3 (general)              | MIT                 | Model License (some builds) | Yes            | Use restrictions (custom)     | 
+| DeepSeek-V2 and other early models | MIT                 | DeepSeek Model License      | Yes            | Use restrictions (custom)     | 
+| DeepSeek-VL series                 | MIT                 | DeepSeek Model License      | Yes            | Use restrictions (custom)     |
+
 ### Author
 DeepSeek AI
 
