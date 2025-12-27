@@ -1,3 +1,11 @@
+### Readings
+[Hugging Face - HY-WorldPlay](https://huggingface.co/tencent/HY-WorldPlay)
+
+[GitHub HY-WorldPlay](https://github.com/Tencent-Hunyuan/HY-WorldPlay)
+
+### Date
+December 17, 2025
+
 ### License Text
 ```
 TENCENT HY-WORLDPLAY COMMUNITY LICENSE AGREEMENT
