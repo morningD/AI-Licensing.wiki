@@ -276,4 +276,6 @@ professional practices.
 * Anti-competition clause: `You must not use the Tencent HY-WorldPlay Works or any Output or results of the Tencent HY-WorldPlay Works to improve any other AI model (other than Tencent HY-WorldPlay or Model Derivatives thereof).`
 
 ### My Comments
-This is one of the most restrictive proprietary licenses I have seen, imposing territorial, behavioral, commercial, anti-competition, and runtime restrictions. It is very difficult to fully comply with this license, and I would advise avoiding the use of any derivatives or outputs from it in your open source or commercial projects.
+* This is one of the most restrictive proprietary licenses I have seen, imposing territorial, behavioral, commercial, anti-competition, and runtime restrictions. It is very difficult to fully comply with this license, and I would advise avoiding the use of any derivatives or outputs from it in your open source or commercial projects.
+
+* It defines “Model Derivatives” by reference to “Model Derivative,” creating a circular definition.
