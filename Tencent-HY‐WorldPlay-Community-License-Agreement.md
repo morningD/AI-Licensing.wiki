@@ -267,11 +267,13 @@ professional practices.
 * Outputs are not considered “Model Derivatives,” but models created through the transfer or use of Outputs (e.g., via distillation) are explicitly considered “Model Derivatives.”
 * The license governs the use and distribution of the model, related documentation, code, derivative models, and Outputs.
 * Distribution explicitly includes API-based and web-based access.
-* Requires separate written approval from the licensor if the licensee’s Monthly Active Users (MAU) exceed 1 million.
+* Limited Commercial: Requires separate written approval from the licensor if the licensee’s Monthly Active Users (MAU) exceed 1 million.
 * Includes mandatory compliance-with-law obligations.
 * The definition of the licensed materials (Tencent HY-WorldPlay) relies on an external link, which may introduce uncertainty or instability.
 * The license does not explicitly grant copyright or patent rights, nor does it explicitly state that the license is irrevocable.
 * Specifies the governing law and jurisdiction as the Hong Kong Special Administrative Region (HKSAR).
+* This license may be terminated if the licensee initiates a lawsuit against the licensor or alleges that the your distributed licensed materials or Outputs infringe IPRs.
+* Anti-competition clause: `You must not use the Tencent HY-WorldPlay Works or any Output or results of the Tencent HY-WorldPlay Works to improve any other AI model (other than Tencent HY-WorldPlay or Model Derivatives thereof).`
 
 ### My Comments
 
