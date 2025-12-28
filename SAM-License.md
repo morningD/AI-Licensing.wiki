@@ -150,3 +150,14 @@ to such modification. Except as provided in this Agreement, no modification or
 addition to any provision of this Agreement will be binding unless it is in 
 writing and signed by an authorized representative of both you and Meta.
 ```
+
+### Notes
+* It is a proprietary license and is clearly not OSD-compliant.
+* The licensed materials include the model, related code, and related documentation.
+* The grant of rights is not explicitly irrevocable. Given that the licensor reserves the right to modify the license at any time, the license can be reasonably understood as effectively revocable.
+* The license does not clearly define “derivative works” and does not specify whether distillation constitutes a derivative.
+* Copyright and patent rights are not explicitly granted.
+* The license designates a specific governing law and jurisdiction.
+* It includes a broad IPR litigation retaliation clause, covering not only patent claims but also other IP rights such as copyright.
+* It imposes legal-compliance and trade-control conditions, including representations that the licensee is not subject to Trade Controls, and prohibits reverse engineering.
+* It requires acknowledgment of the use of the SAM Materials in research publications that report results obtained using the materials.
