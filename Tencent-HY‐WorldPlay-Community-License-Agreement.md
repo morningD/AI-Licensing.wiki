@@ -258,3 +258,20 @@ physical or psychological harm;
 including, but not limited to, financial, legal, medical/health, or other 
 professional practices.
 ```
+
+### Features
+
+* A proprietary license that imposes territorial restrictions excluding the EU, the UK, and South Korea, and prohibits the use, reproduction, modification, distribution, or display of the model and its Outputs in those jurisdictions (a clear violation of the OSD).
+* The license agreement may be unilaterally updated by the licensor (Tencent).
+* It contains an OpenRAIL-like Acceptable Use Policy that imposes behavior-based restrictions.
+* Outputs are not considered “Model Derivatives,” but models created through the transfer or use of Outputs (e.g., via distillation) are explicitly considered “Model Derivatives.”
+* The license governs the use and distribution of the model, related documentation, code, derivative models, and Outputs.
+* Distribution explicitly includes API-based and web-based access.
+* Requires separate written approval from the licensor if the licensee’s Monthly Active Users (MAU) exceed 1 million.
+* Includes mandatory compliance-with-law obligations.
+* The definition of the licensed materials (Tencent HY-WorldPlay) relies on an external link, which may introduce uncertainty or instability.
+* The license does not explicitly grant copyright or patent rights, nor does it explicitly state that the license is irrevocable.
+* Specifies the governing law and jurisdiction as the Hong Kong Special Administrative Region (HKSAR).
+
+### My Comments
+
