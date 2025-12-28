@@ -161,3 +161,8 @@ writing and signed by an authorized representative of both you and Meta.
 * It includes a broad IPR litigation retaliation clause, covering not only patent claims but also other IP rights such as copyright.
 * It imposes legal-compliance and trade-control conditions, including representations that the licensee is not subject to Trade Controls, and prohibits reverse engineering.
 * It requires acknowledgment of the use of the SAM Materials in research publications that report results obtained using the materials.
+
+### My Comments
+* This license prohibits reverse engineering (and encouraging others to do so), including decompiling or discovering the underlying components of the SAM Materials. It is unclear whether distillation would be considered to fall within this prohibition; if so, this would effectively function as an anti-distillation license.
+* The requirement that the licensee acknowledge the use of, or work “in connection with,” SAM Materials in research publications is quite ambiguous. It is unclear how “in connection with” should be defined—for example, does it include merely studying the same task as SAM, or research that improves upon ideas presented in SAM-related papers?
+* The Trade Controls provisions impose additional legal and geopolitical constraints (maybe a liability shifting).
