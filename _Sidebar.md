@@ -9,6 +9,7 @@
   * [Mulan ‐ OpenI Model License](https://github.com/morningD/AI-Licensing/wiki/Mulan-%E2%80%90-OpenI-Model-License)
   * [DeepSeek License Agreement](https://github.com/morningD/AI-Licensing/wiki/DeepSeek-License-Agreement)
   * [Tencent HY‐WorldPlay Community License Agreement](https://github.com/morningD/AI-Licensing/wiki/Tencent-HY%E2%80%90WorldPlay-Community-License-Agreement)
+  * [SAM License](https://github.com/morningD/AI-Licensing/wiki/SAM-License)
 
 [Dataset License](https://github.com/morningD/AI-Licensing/wiki/Dataset-License)
   * [Nwulite Obodo Open Data License 1.0](https://github.com/morningD/AI-Licensing/wiki/Nwulite-Obodo-Open-Data-License--1.0)
