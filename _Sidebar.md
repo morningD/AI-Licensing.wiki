@@ -12,6 +12,7 @@
   * [SAM License](https://github.com/morningD/AI-Licensing/wiki/SAM-License)
   * [NVIDIA Nemotron Open Model License](https://github.com/morningD/AI-Licensing/wiki/NVIDIA-Nemotron-Open-Model-License)
   * [NVIDIA Open Model License Agreement](https://github.com/morningD/AI-Licensing/wiki/NVIDIA-Open-Model-License-Agreement)
+  * [NVIDIA License (NVIDIA OneWay Noncommercial License)](https://github.com/morningD/AI-Licensing/wiki/NVIDIA-License-(NVIDIA-OneWay-Noncommercial-License))
 
 [Dataset License](https://github.com/morningD/AI-Licensing/wiki/Dataset-License)
   * [Nwulite Obodo Open Data License 1.0](https://github.com/morningD/AI-Licensing/wiki/Nwulite-Obodo-Open-Data-License--1.0)
