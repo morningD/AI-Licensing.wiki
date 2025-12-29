@@ -3,6 +3,8 @@
 
 [NVIDIA Nemotron Open Model License](https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-nemotron-open-model-license/)
 
+[NVIDIA Nemotron](https://developer.nvidia.com/nemotron)
+
 ### Author
 NVIDIA
 
