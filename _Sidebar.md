@@ -16,6 +16,7 @@
 
 [Dataset License](https://github.com/morningD/AI-Licensing/wiki/Dataset-License)
   * [Nwulite Obodo Open Data License 1.0](https://github.com/morningD/AI-Licensing/wiki/Nwulite-Obodo-Open-Data-License--1.0)
+  * [NVIDIA Open Model License Agreement](https://github.com/morningD/AI-Licensing/wiki/NVIDIA-Open-Model-License-Agreement)
 
 [AI‐related Software Licenses](https://github.com/morningD/AI-Licensing/wiki/AI%E2%80%90related-Software-Licenses)
   * [Dify Open Source License](https://github.com/morningD/AI-Licensing/wiki/Dify-Open-Source-License)
