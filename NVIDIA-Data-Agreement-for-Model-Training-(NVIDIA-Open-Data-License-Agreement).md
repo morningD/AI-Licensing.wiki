@@ -1,6 +1,8 @@
 ### Readings
 [HuggingFace Nemotron-Pre-Training-Dataset-v1](https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Dataset-sample)
 
+[Open Definition 2.1](https://opendefinition.org/od/2.1/en/)
+
 ### README of Nemotron-Pre-Training-Dataset
 This dataset contains synthetic data created using the following models:
 
@@ -216,7 +218,29 @@ communications and (b) any additional or different terms or conditions, whether
 contained in purchase orders, order acknowledgments, invoices or otherwise, 
 will not be binding on the receiving party and are null and void.
 
-
-
 (v. August 15, 2025)
 ```
+
+### Notes
+* This license restricts use of the Datasets to “internal training” only, but the term is not defined. It is unclear what qualifies as internal vs. external training—for example, whether distributing a trained model, publishing weights, or releasing adapters (e.g., LoRA) is permitted.
+* Use of the Datasets must comply with applicable laws and regulations.
+* No explicit copyright license is granted for the Datasets.
+* The license terminates if the Company commences or participates in any legal proceeding against NVIDIA with respect to the Datasets, and the licensee must indemnify NVIDIA against third-party claims arising from use or distribution of the Datasets.
+* Users must agree to and comply with [NVIDIA’s Trustworthy AI terms](https://www.nvidia.com/en-us/agreements/trustworthy-ai/terms/).
+* Users must comply with trade-compliance and export-control requirements.
+* The granted rights may be revoked or reassigned, as NVIDIA may terminate for convenience and may freely assign the agreement.
+
+
+
+### Compliance with the Open Definition 2.1
+Open Definition Requirement | Complies?
+-- | --
+Open License (1.1) | ❌
+Free Use (2.1.1) | ❌
+Redistribution (2.1.2) | ❌
+Modification (2.1.3) | ❌
+Any Purpose (2.1.8) | ❌
+Propagation (2.1.7) | ❌
+Irrevocability | ❌
+
+
