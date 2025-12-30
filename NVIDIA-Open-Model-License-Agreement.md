@@ -5,7 +5,7 @@
 
 [HuggingFace - NVIDIA-Nemotron-3-Nano-30B-A3B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16)
 
-[The Hidden Risks of NVIDIA’s Open Model License](https://shujisado.org/2025/12/19/nvidia-open-model-license-a-corporate-risk-analysis/)
+[Shuji Sado - The Hidden Risks of NVIDIA’s Open Model License](https://shujisado.org/2025/12/19/nvidia-open-model-license-a-corporate-risk-analysis/)
 
 ### License Text
 ```
