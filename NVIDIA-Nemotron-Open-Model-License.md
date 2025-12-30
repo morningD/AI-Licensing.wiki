@@ -156,3 +156,7 @@ END OF TERMS AND CONDITIONS
 * The license explicitly states that NVIDIA does not claim ownership of outputs generated using the Works.
 * The indemnification clause requires the licensee to indemnify and hold NVIDIA harmless for claims related to the use or distribution of the Works, Derivative Works, and outputs, despite NVIDIA disclaiming ownership of such outputs.
 * The license specifies governing law and exclusive jurisdiction, requiring compliance with export, import, trade and economic sanctions laws.
+
+### My Comments
+This looks like a relatively open license from NVIDIA. Surprisingly, it does not prohibit commercial use and does not require compliance with separate company use policies or Responsible/Trustworthy AI terms. Aside from the risks introduced by the indemnification clause, I think it is relatively safe to use works under this license in project.
+
