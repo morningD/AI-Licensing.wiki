@@ -211,4 +211,4 @@ Last Modified: June 27, 2024
 
 ### My Comments
 This is a highly restrictive proprietary model license. Use of models under this license should be avoided in your AI product development, as there is a significant risk of unintentional breach and subsequent revocation.
-For example, the concept of bypassing a Guardrail is defined very broadly and may capture routine practices such prompt engineering, fine-tuning, or even using third-party hosting or inference services, all of which could plausibly be interpreted as reducing or circumventing guardrails.
+For example, the concept of bypassing Guardrail is defined very broadly ("associated safety guardrail hyperparameter, encryption, security, digital rights management, or authentication mechanism") and may capture routine practices such prompt engineering, fine-tuning, or even using third-party hosting or inference services, all of which could plausibly be interpreted as reducing or circumventing the Guardrails.
