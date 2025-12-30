@@ -149,3 +149,10 @@ destinations, end-users and end-use.
 
 END OF TERMS AND CONDITIONS
 ```
+### Features
+* The license grant is irrevocable and sublicensable.
+* The definition of Derivative Works is inherited from traditional copyright doctrine (e.g., “editorial revisions, annotations, elaborations”) and provides no clarification for ML-specific practices, such as fine-tuning, distillation, LoRA/adapters, or weight merging. The “separable or merely linking” language is software-centric and ill-suited to machine learning models.
+* The clause stating that “if You institute patent or copyright litigation … any licenses granted to You under this License shall terminate” constitutes a broad retaliation provision: it applies to copyright (not only patents) and is triggered by litigation against any entity, not solely NVIDIA.
+* The license explicitly states that NVIDIA does not claim ownership of outputs generated using the Works.
+* The indemnification clause requires the licensee to indemnify and hold NVIDIA harmless for claims related to the use or distribution of the Works, Derivative Works, and outputs, despite NVIDIA disclaiming ownership of such outputs.
+* The license specifies governing law and exclusive jurisdiction, requiring compliance with export, import, trade and economic sanctions laws.
