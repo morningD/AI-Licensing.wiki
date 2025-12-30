@@ -5,6 +5,8 @@
 
 [HuggingFace - NVIDIA-Nemotron-3-Nano-30B-A3B-BF16](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16)
 
+[The Hidden Risks of NVIDIA’s Open Model License](https://shujisado.org/2025/12/19/nvidia-open-model-license-a-corporate-risk-analysis/)
+
 ### License Text
 ```
 NVIDIA Open Model License Agreement
@@ -195,3 +197,18 @@ Last Modified: June 27, 2024
 `Ethical Use. NVIDIA is committed to safety, trust and transparency in AI development. NVIDIA encourages you to (a) ensure that the product or service you develop, use, offer as a service or distribute meets the legal and ethical requirements of the relevant industry or use case, (b) take reasonable measures to address unintended bias and to mitigate harm to others, including underrepresented or vulnerable groups, and (c) inform users of the nature and limitations of the product or service.`
 
 `Prohibited Uses. NVIDIA expressly prohibits the use of its products or services for any purpose in violation of applicable law or regulation, including but not limited to (a) illegal surveillance, (b) illegal collection or processing of biometric information without the consent of the subject where required under applicable law, or (c) illegal harassment, abuse, threatening or bullying of individuals or groups of individuals or intentionally misleading or deceiving others.`
+
+### Notes
+* “Open” appears in the license name, but this is not an Open Source license under OSI or Open Definition standards.
+* The license grant implicitly covers copyright and patent rights; however, it is revocable, and NVIDIA reserves the right to update the Agreement unilaterally at any time, undermining downstream certainty.
+* The retaliation clause is unusually broad: it applies to copyright as well as patents, applies against any party (not only NVIDIA), and extends to outputs, not just the model itself.
+* The license imposes behavioral use restrictions by incorporating NVIDIA’s Trustworthy AI terms.
+* If a user bypasses, disables, reduces the efficacy of, or circumvents any Guardrail, the license terminates automatically.
+* The license requires compliance with export controls and economic sanctions, introducing jurisdiction- and policy-dependent obligations.
+* It includes advertising and branding requirements, such as displaying “Built on NVIDIA Cosmos” in user interfaces or related materials (e.g., blogpost, website, document).
+* The definition of Derivative Model remains vague and does not clearly address whether techniques such as distillation constitute a derivative; however, the advertising clause suggests it likely applies, as it covers using outputs to “improve an AI model.”
+* Licensees must indemnify and hold harmless NVIDIA for claims related to their use or distribution of the Model, Derivative Models, or outputs, despite NVIDIA disclaiming ownership of outputs.
+
+### My Comments
+This is a highly restrictive proprietary model license. Use of models under this license should be avoided in your AI product development, as there is a significant risk of unintentional breach and subsequent revocation.
+For example, the concept of bypassing a Guardrail is defined very broadly and may capture routine practices such prompt engineering, fine-tuning, or even using third-party hosting or inference services, all of which could plausibly be interpreted as reducing or circumventing guardrails.
