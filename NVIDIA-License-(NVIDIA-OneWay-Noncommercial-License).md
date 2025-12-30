@@ -90,3 +90,10 @@ NOT LIMITED TO LOSS OF GOODWILL, BUSINESS INTERRUPTION, LOST PROFITS OR DATA,
 COMPUTER FAILURE OR MALFUNCTION, OR ANY OTHER DAMAGES OR LOSSES), EVEN IF 
 THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 ```
+
+### Features
+* As indicated by the license name, this is a one-way non-commercial license: licensees may use the Work and any derivative works only for non-commercial purposes, while NVIDIA and its affiliates retain the right to use them commercially.
+* The copyright grant is sublicensable.
+
+### My Comments
+This license is concise and somewhat “permissive,” with the only OSD-violating restriction being its non-commercial use limitation.
